@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Run buttons in the gutter for `fn main` and each `test` block, and tasks in the task picker (`task: spawn`): run, build, check, format and test (`pelago` must be on `PATH`).
+
 ## 0.1.0
 
 - Highlighting, brackets, indents and outline follow the pinned `tree-sitter-pelago` grammar, which now parses braid types (`braid<A, B; N>`, `(a, b; N)`), `x!` / `x!!`, mode marks in function types, and colours the 128/256-bit integer and `float16`..`float256` types and the window type `[T..]`.

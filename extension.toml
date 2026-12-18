@@ -8,7 +8,7 @@ repository = "https://github.com/pelagolang/zed-pelago"
 
 [grammars.pelago]
 repository = "https://github.com/pelagolang/tree-sitter-pelago"
-commit = "8f0c5de0e10a14a99f3ba414f590d584cf002430"
+commit = "483a8c5670b8f6d0804779a2ad0134a219203830"
 
 [language_servers.pelago]
 name = "Pelago"

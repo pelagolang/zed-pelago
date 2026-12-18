@@ -32,6 +32,10 @@ cargo build --release --target wasm32-wasip2
 `script/check-queries.sh` checks that the files in `languages/pelago/` are exact copies of the ones in the pinned grammar commit. CI runs both,
 and also builds the pinned grammar to wasm the way Zed does.
 
+## Run and test
+
+A play button appears next to `fn main` and each `test "name"` block. `task: spawn` lists `pelago run`, `build`, `check`, `fmt` and `test` for the current file or folder. Debugging (`pelago dap`) is not offered here yet: Zed lets extensions add debug adapters through its own debug API, which is a separate step.
+
 ## Publishing
 
 Not published yet: neither the Zed registry nor `zed.dev/extensions` lists Pelago (checked 2026-11-25). See [PUBLISHING.md](PUBLISHING.md) for the registry steps and [CHANGELOG.md](CHANGELOG.md) for what the next release carries. Until then, install it as a dev extension (above).
