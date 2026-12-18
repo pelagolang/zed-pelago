@@ -1,0 +1,38 @@
+[
+  {
+    "label": "pelago run $ZED_FILENAME",
+    "command": "pelago",
+    "args": ["run", "$ZED_FILE"],
+    "tags": ["pelago-main"],
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "pelago test $ZED_SYMBOL",
+    "command": "pelago",
+    "args": ["test", "--filter", "$ZED_SYMBOL", "$ZED_DIRNAME"],
+    "tags": ["pelago-test"],
+    "use_new_terminal": false,
+    "reveal": "always"
+  },
+  {
+    "label": "pelago check $ZED_DIRNAME",
+    "command": "pelago",
+    "args": ["check", "$ZED_DIRNAME"]
+  },
+  {
+    "label": "pelago test $ZED_DIRNAME",
+    "command": "pelago",
+    "args": ["test", "$ZED_DIRNAME"]
+  },
+  {
+    "label": "pelago build $ZED_FILENAME",
+    "command": "pelago",
+    "args": ["build", "$ZED_FILE"]
+  },
+  {
+    "label": "pelago fmt $ZED_FILENAME",
+    "command": "pelago",
+    "args": ["fmt", "$ZED_FILE"]
+  }
+]
