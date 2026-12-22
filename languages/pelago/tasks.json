@@ -10,7 +10,7 @@
   {
     "label": "pelago test $ZED_SYMBOL",
     "command": "pelago",
-    "args": ["test", "--filter", "$ZED_SYMBOL", "$ZED_DIRNAME"],
+    "args": ["test", "--filter", "$ZED_SYMBOL", "$ZED_DIRNAME/.."],
     "tags": ["pelago-test"],
     "use_new_terminal": false,
     "reveal": "always"

@@ -1,5 +1,6 @@
 name = "Pelago"
 grammar = "pelago"
+debuggers = ["pelago"]
 path_suffixes = ["pel"]
 line_comments = ["/// ", "//~ "]
 block_comment = { start = "///* ", prefix = "", end = "*///", tab_size = 1 }

@@ -1,6 +1,6 @@
 id = "pelago"
 name = "Pelago"
-description = "Pelago language support: syntax highlighting and the `pelago lsp` language server."
+description = "Pelago language support: syntax highlighting, the `pelago lsp` language server and debugging with `pelago dap`."
 version = "0.1.0"
 schema_version = 1
 authors = ["pelagolang"]
@@ -13,3 +13,7 @@ commit = "483a8c5670b8f6d0804779a2ad0134a219203830"
 [language_servers.pelago]
 name = "Pelago"
 languages = ["Pelago"]
+
+[debug_adapters.pelago]
+
+[debug_locators.pelago]

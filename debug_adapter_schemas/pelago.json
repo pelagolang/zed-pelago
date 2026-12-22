@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["request", "program"],
+  "properties": {
+    "request": { "type": "string", "enum": ["launch"], "description": "`pelago dap` only launches." },
+    "program": { "type": "string", "description": "A .pel file or a package folder." },
+    "args": { "type": "array", "items": { "type": "string" }, "description": "Arguments passed to main." },
+    "test": { "type": "string", "description": "Run one test block instead of main (its label, like `tests.util: twice doubles`)." },
+    "stopOnEntry": { "type": "boolean", "description": "Stop at the first line.", "default": false }
+  }
+}

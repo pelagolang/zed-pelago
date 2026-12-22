@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The run button of a `test` block found no tests: it now runs the package above the `tests/` folder.
+- Debugging with `pelago dap`: breakpoints, stepping, the call stack and locals. Start it from the run buttons of `fn main` and `test` blocks, the new session dialog or `.zed/debug.json`. Needs a `pelago` with the `dap` command.
 - Run buttons in the gutter for `fn main` and each `test` block, and tasks in the task picker (`task: spawn`): run, build, check, format and test (`pelago` must be on `PATH`).
 
 ## 0.1.0
