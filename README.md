@@ -9,9 +9,27 @@
 
 Language support for [Pelago](https://github.com/pelagolang/pelago) (`.pel` files) in the Zed editor.
 
+- **Snippets:** `fn`, `struct`, `enum`, `switch` and others.
 - **Colours, brackets, indents, outline:** from the Tree-sitter grammar in `pelagolang/tree-sitter-pelago`, pinned by commit in `extension.toml`.
   The query files in `languages/pelago/` are copies of that repository's `queries/`; copy them again when the grammar changes and bump the commit.
 - **Language server:** the extension starts `pelago lsp` (errors as you type, hover, go to definition, references, completion). Debugging uses `pelago dap`. The `pelago` tool must be on your `PATH` (on Windows the folder that holds `pelago.exe`, or `cargo install --path compiler` in the compiler repository); restart Zed after changing `PATH`.
+
+## Pelago colours and hints
+
+Both are off in Zed by default. Add this to your Zed settings (command palette, `zed: open settings file`):
+
+```json
+{
+  "languages": {
+    "Pelago": {
+      "semantic_tokens": "combined",
+      "inlay_hints": { "enabled": true }
+    }
+  }
+}
+```
+
+The colours are the ones of the VS Code extension (`languages/pelago/semantic_token_rules.json`) and apply to Pelago files only. Without the setting, `.pel` files use your Zed theme.
 
 ## Icons
 

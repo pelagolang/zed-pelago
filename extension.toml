@@ -5,10 +5,11 @@ version = "0.1.0"
 schema_version = 1
 authors = ["pelagolang"]
 repository = "https://github.com/pelagolang/zed-pelago"
+snippets = ["./snippets/pelago.json"]
 
 [grammars.pelago]
 repository = "https://github.com/pelagolang/tree-sitter-pelago"
-commit = "483a8c5670b8f6d0804779a2ad0134a219203830"
+commit = "4154db45797b6db1a05a5db0485f687de308363f"
 
 [language_servers.pelago]
 name = "Pelago"
