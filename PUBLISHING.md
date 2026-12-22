@@ -41,5 +41,5 @@ Bump `version` here, push, then in a fork of the registry run `git submodule upd
 
 ## Rules that must keep holding
 
-- No theme: Pelago colours come from the user's own Zed theme. This repository contributes none.
+- No theme: this repository contributes none. The Pelago colours are token rules for Pelago files only, and only when the user turns `semantic_tokens` on.
 - The extension does not bundle `pelago`; it finds it on `PATH` (`worktree.which`).
