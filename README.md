@@ -55,7 +55,7 @@ Set breakpoints in the gutter, then use the run button of `fn main` or a `test` 
 
 ## Publishing
 
-Not published yet: neither the Zed registry nor `zed.dev/extensions` lists Pelago (checked 2026-11-25). See [PUBLISHING.md](PUBLISHING.md) for the registry steps and [CHANGELOG.md](CHANGELOG.md) for what the next release carries. Until then, install it as a dev extension (above).
+Not published yet: neither the Zed registry nor `zed.dev/extensions` lists Pelago (checked 2026-12-22). See [PUBLISHING.md](PUBLISHING.md) for the registry steps and [CHANGELOG.md](CHANGELOG.md) for what the next release carries. Until then, install it as a dev extension (above).
 
 ## Licence
 
